@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Awongiwe Siboyana 👋
 
-<!--
-**awongiwesiboyana535-boop/awongiwesiboyana535-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring IT Support & Systems Development Student  
+🎯 Transitioning from Customer Service into Technology  
+📚 Currently studying Systems Development and building practical IT skills  
+🔧 Focused on troubleshooting, technical support, and problem-solving
 
-Here are some ideas to get you started:
+## 🚀 What I'm Working On
+- Building an **IT Support Practice Portfolio**
+- Documenting troubleshooting case studies
+- Learning networking & Windows support fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧩 Skills & Interests
+- IT Support & Service Desk
+- Troubleshooting & Technical Problem Solving
+- Windows & Desktop Support Basics
+- Networking Fundamentals
+- Customer Support & Communication
+
+## 📂 My Practice Portfolio
+👉 View my IT Support Lab here:  
+https://github.com/YOUR-USERNAME/it-support-lab
+
+## 🌱 Learning Journey
+I am actively building my technical confidence through hands-on labs, self-study, and real troubleshooting scenarios.
+
+I believe in continuous learning, resilience, and growth — every day I move one step closer to my tech career goals.
